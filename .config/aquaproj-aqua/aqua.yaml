@@ -53,7 +53,7 @@ packages:
   - name: k1LoW/deck@v1.24.8
   - name: rtk-ai/rtk@v1.4.0
   - name: koalaman/shellcheck@v0.12.0
-  - name: owenlamont/ryl@v0.31.0
+  - name: owenlamont/ryl@v0.32.0
   - name: babarot/gomi@v1.14.2
   - name: ogulcancelik/herdr@v0.9.5
   - name: F1bonacc1/process-compose@v1.130.0
